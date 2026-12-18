@@ -1,0 +1,1 @@
+{"comment": "<iframe src=\"javascript:alert(`xss`)\">", "rating": 5, "captchaId": 0, "captcha": "21"}
